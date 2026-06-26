@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Engineer"
+  short_description: "Run agent work as verifiable loops."
+  default_prompt: "Use $loop-engineer to turn this task into a verifiable loop and execute the next concrete step."
